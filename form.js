@@ -23,7 +23,6 @@
 
     const name = form.name.value.trim();
     const email = form.email.value.trim();
-    const subject = form.subject.value.trim();
     const message = form.message.value.trim();
 
     let valid = true;
@@ -40,11 +39,6 @@
       showError("email", "Enter a valid email address"); 
       valid = false; 
     } else clearError("email");
-
-    if (!subject) { 
-      showError("subject", "Subject is required"); 
-      valid = false; 
-    } else clearError("subject");
 
     if (!message) { 
       showError("message", "Message is required"); 
